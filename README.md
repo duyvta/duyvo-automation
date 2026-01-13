@@ -1,1 +1,1 @@
-# duyvo-automation
+# coinglass-automation
